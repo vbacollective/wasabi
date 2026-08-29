@@ -80,7 +80,6 @@
 - [Contributors](#contributors)
 - [Community & Acknowledgements](#community--acknowledgements)
 - [Research](#research)
-- [Stargazers over time](#stargazers-over-time)
 - [Contributing](#contributing)
 - [Security](#security)
 - [License](#license)
@@ -672,10 +671,6 @@ Wasabi is the result of years of continuous research, experimentation, and commu
 The knowledge embedded in this single `.bas` file spans socket programming, cryptographic handshakes, memory management, machine code injection, proxy authentication flows, and real-time protocol design, all adapted to the constraints of a single-threaded interpreted runtime that was never meant to do any of this.
 
 This repository is intentionally structured to serve as a reference beyond Wasabi itself. The engineering applied here, the thunk patterns, the Schannel integration, the async dispatch model, the middleware architecture, can be extracted and reused as the foundation for future VBA modules, libraries, and tools. The integration tests in [`tests/`](tests/) and the benchmark harness in [`benchmark/`](benchmark/) are there precisely so this codebase can be studied, not just used.
-
-## Stargazers over time
-
-[![Stargazers over time](https://starchart.cc/vbacollective/wasabi.svg?variant=adaptive)](https://github.com/vbacollective/wasabi/stargazers)
 
 ## Contributing
 
